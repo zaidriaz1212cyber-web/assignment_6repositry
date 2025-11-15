@@ -1,0 +1,108 @@
+* {
+    font-family: Roboto, arial, sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 14px;
+    color: rgb(255, 255, 255);
+}
+
+.img1 {
+    margin-left: 400px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+    border-radius: 1px;
+    padding: 7px;
+}
+
+.img1:hover {
+    transform: scale(1.1);
+    transition: all 0.3s ease-in-out;
+}
+
+.img2 {
+    margin-left: 5px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+    border-radius: 1px;
+    padding: 7px;
+}
+
+.img2:hover {
+    transform: scale(1.1);
+    transition: all 0.3s ease-in-out;
+}
+
+.nav-bar {
+    margin-left: 400px;
+    margin-top: 38px;
+    color: black;
+    margin-right: 30px;
+}
+
+.a {
+    margin-left: 3px;
+    text-decoration: none;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+    border-radius: 1px;
+    padding: 30px;
+    border-radius: 5px;
+    color: black;
+
+}
+.a:hover{
+    background-color: gray;
+}
+.i1{
+    margin-top: 100px;
+    margin-left: 400px;
+    border-radius: 10px;
+}
+.i{
+   margin-left: 10px;
+   border-radius: 10px;
+   margin-top: 150px;
+   width: 450px;
+}
+.i2{
+    margin-top: 7px;
+    margin-left: 1100px;
+
+}
+.i1:hover{
+    transform: scale(1.1);
+    transition: all 0.2s ease-in;
+}
+.i:hover{
+    transform: scale(1.1);
+    transition: all 0.2s ease-in;
+}
+.i3{
+    margin-right: 200px;
+    margin-top: -300px;
+    margin-left: 400px;
+    border-radius: 10px;
+}
+.i2:hover{
+    transform: scale(1.1);
+    transition: all 0.2s ease-in;
+}
+.i3:hover{
+    transform: scale(1.1);
+    transition: all 0.2s ease-in;
+}
+.i4:hover{
+    transform: scale(1.1);
+    transition: all 0.2s ease-in;
+}
+.i4{
+    margin-left: -150px;
+    margin-top: -300px;
+    border-radius: 10px;
+}
+.i5{
+    margin-left: 90px;
+    margin-top: 40px;
+    border-radius: 10px;
+}
+.i5{
+    transform: scale(1.1);
+    transition: all 0.2s ease-in;
+}
